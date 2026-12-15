@@ -1,0 +1,21 @@
+{
+  "rows": {
+    "1": [
+      true,
+      true
+    ],
+    "2": [
+      false,
+      false
+    ],
+    "3": [
+      false,
+      false
+    ],
+    "4": [
+      false,
+      true
+    ]
+  },
+  "schema": 1
+}
